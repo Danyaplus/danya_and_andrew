@@ -152,6 +152,12 @@ function dbError(error) {
 export class AuthStore {
   constructor({ url, secretKey }) {
     if (!url || !secretKey) throw new Error('SUPABASE_CONFIG_REQUIRED');
+    this.db = mysql.createConnection({
+    host: 'localhost',
+    user: 'root',
+    password: '123456',
+    database: 'my_database'
+});
     this.supabase = createClient(url, secretKey, {
       auth: {
         persistSession: false,

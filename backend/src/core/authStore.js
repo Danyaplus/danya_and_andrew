@@ -153,10 +153,10 @@ export class AuthStore {
   constructor({ url, secretKey }) {
     if (!url || !secretKey) throw new Error('SUPABASE_CONFIG_REQUIRED');
     this.db = mysql.createConnection({
-    host: 'localhost',
-    user: 'root',
-    password: '123456',
-    database: 'my_database'
+    host: 'wecando.mysql.tools',
+    user: 'wecando_kodumi',
+    password: 'Ve2M+e27j)',
+    database: 'wecando_kodumi'
 });
     this.supabase = createClient(url, secretKey, {
       auth: {

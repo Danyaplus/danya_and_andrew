@@ -1,4 +1,0 @@
-# Optional Apache static hosting (frontend/dist is the document root).
-# Locale pages already have their own index.html; games use hash routes.
-DirectoryIndex index.html
-

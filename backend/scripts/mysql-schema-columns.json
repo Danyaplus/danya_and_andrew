@@ -1,0 +1,414 @@
+{
+  "codumi_admin_account_bans": [
+    "user_id",
+    "start_at",
+    "expires_at",
+    "reason",
+    "created_at"
+  ],
+  "codumi_admin_audit": [
+    "id",
+    "action",
+    "user_id",
+    "ip",
+    "amount",
+    "reason",
+    "detail",
+    "created_at",
+    "actor"
+  ],
+  "codumi_admin_coin_ledger": [
+    "id",
+    "user_id",
+    "delta",
+    "balance_after",
+    "source",
+    "reason",
+    "created_at"
+  ],
+  "codumi_admin_ip_bans": [
+    "ip",
+    "start_at",
+    "expires_at",
+    "reason",
+    "created_at"
+  ],
+  "codumi_admin_ip_visits": [
+    "user_id",
+    "ip",
+    "last_seen_at"
+  ],
+  "codumi_admin_match_telemetry": [
+    "room_id",
+    "game_id",
+    "user_a",
+    "user_b",
+    "winner_id",
+    "elapsed_ms",
+    "settled",
+    "finished_at"
+  ],
+  "codumi_badge_claims": [
+    "user_id",
+    "badge_id",
+    "xp_reward",
+    "claimed_at"
+  ],
+  "codumi_coin_ledger": [
+    "user_id",
+    "source",
+    "amount",
+    "created_at"
+  ],
+  "codumi_coin_wallets": [
+    "user_id",
+    "coins",
+    "updated_at"
+  ],
+  "codumi_daily_reward_claims": [
+    "user_id",
+    "claim_date",
+    "streak_day",
+    "coins_awarded",
+    "xp_awarded",
+    "claimed_at"
+  ],
+  "codumi_daily_reward_state": [
+    "user_id",
+    "streak",
+    "last_claim_date",
+    "updated_at"
+  ],
+  "codumi_duel_invites": [
+    "id",
+    "from_user_id",
+    "to_user_id",
+    "game_id",
+    "status",
+    "created_at",
+    "expires_at"
+  ],
+  "codumi_extra_purchases": [
+    "user_id",
+    "item_id"
+  ],
+  "codumi_fair_reward_claims": [
+    "room_id",
+    "user_id",
+    "opponent_id",
+    "pair_key",
+    "outcome",
+    "rewarded_at"
+  ],
+  "codumi_game_availability": [
+    "game_id",
+    "status",
+    "updated_at"
+  ],
+  "codumi_market_builtin_catalog": [
+    "item_id",
+    "kind",
+    "original_price"
+  ],
+  "codumi_market_categories": [
+    "id",
+    "name",
+    "kind",
+    "icon",
+    "created_at"
+  ],
+  "codumi_market_equipped": [
+    "user_id",
+    "kind",
+    "product_id"
+  ],
+  "codumi_market_legacy_overrides": [
+    "item_id",
+    "name",
+    "icon",
+    "description",
+    "image_path",
+    "active",
+    "updated_at",
+    "art_mode",
+    "art_style",
+    "price_override",
+    "sale_price"
+  ],
+  "codumi_market_owned": [
+    "user_id",
+    "product_id",
+    "purchased_at"
+  ],
+  "codumi_market_products": [
+    "id",
+    "title",
+    "description",
+    "kind",
+    "image_path",
+    "price",
+    "sale_price",
+    "active",
+    "bundle_items",
+    "created_at",
+    "updated_at",
+    "category_id",
+    "art_mode",
+    "art_symbol",
+    "art_style",
+    "archived_at"
+  ],
+  "codumi_market_sections": [
+    "id",
+    "section_type",
+    "kind",
+    "category_id",
+    "title",
+    "subtitle",
+    "icon",
+    "item_ids",
+    "active",
+    "sort_order",
+    "updated_at",
+    "legacy_item_ids"
+  ],
+  "codumi_match_awards": [
+    "room_id",
+    "user_id"
+  ],
+  "codumi_match_escrows": [
+    "room_id",
+    "game_id",
+    "player_a",
+    "player_b",
+    "stake",
+    "state",
+    "winner_id",
+    "receipt",
+    "created_at",
+    "closed_at"
+  ],
+  "codumi_match_results": [
+    "room_id",
+    "user_id",
+    "game_id",
+    "outcome",
+    "created_at"
+  ],
+  "codumi_match_reward_entries": [
+    "room_id",
+    "user_id",
+    "outcome",
+    "xp_earned",
+    "coins_earned",
+    "rewarded_at"
+  ],
+  "codumi_match_reward_rooms": [
+    "room_id",
+    "game_id",
+    "player_low",
+    "player_high",
+    "winner_id",
+    "settled_at"
+  ],
+  "codumi_notifications": [
+    "id",
+    "user_id",
+    "kind",
+    "title",
+    "message",
+    "link",
+    "is_read",
+    "created_at",
+    "expires_at"
+  ],
+  "codumi_owned_cosmetics": [
+    "user_id",
+    "item_id",
+    "purchased_at"
+  ],
+  "codumi_owned_titles": [
+    "user_id",
+    "title_id",
+    "purchased_at"
+  ],
+  "codumi_platform_announcements": [
+    "id",
+    "original_text",
+    "translations",
+    "start_at",
+    "end_at",
+    "enabled",
+    "created_at"
+  ],
+  "codumi_player_progress": [
+    "user_id",
+    "matches_finished",
+    "max_friends",
+    "game_ids",
+    "updated_at",
+    "xp",
+    "wins",
+    "losses",
+    "draws"
+  ],
+  "codumi_profile_extras": [
+    "user_id",
+    "site_background_id",
+    "emblem_id",
+    "nickname_color",
+    "saved_colors",
+    "site_animation_enabled"
+  ],
+  "codumi_profile_looks": [
+    "user_id",
+    "background_id",
+    "frame_id",
+    "card_style_id",
+    "emblem_id",
+    "updated_at"
+  ],
+  "codumi_profile_showcase": [
+    "user_id",
+    "title_id",
+    "badge_ids",
+    "updated_at",
+    "title_colors"
+  ],
+  "codumi_quest_claims": [
+    "user_id",
+    "period_type",
+    "period_key",
+    "quest_id",
+    "xp_reward",
+    "source_room_id",
+    "claimed_at"
+  ],
+  "codumi_server_events": [
+    "id",
+    "created_at",
+    "kind",
+    "severity",
+    "user_id",
+    "game_id",
+    "room_id",
+    "details",
+    "review_state",
+    "meta"
+  ],
+  "codumi_support_tickets": [
+    "id",
+    "author_id",
+    "target_user_id",
+    "category",
+    "game_id",
+    "title",
+    "body",
+    "status",
+    "images",
+    "admin_note",
+    "created_at",
+    "updated_at"
+  ],
+  "codumi_verified_match_payouts": [
+    "room_id",
+    "game_id",
+    "player_a",
+    "player_b",
+    "winner_id",
+    "is_draw",
+    "receipt",
+    "created_at"
+  ],
+  "direct_chat_reads": [
+    "user_id",
+    "friend_id",
+    "last_read_at"
+  ],
+  "direct_message_hidden": [
+    "user_id",
+    "message_id",
+    "created_at"
+  ],
+  "direct_messages": [
+    "id",
+    "from_user_id",
+    "to_user_id",
+    "text",
+    "created_at",
+    "reply_to",
+    "reactions",
+    "media_path",
+    "media_kind",
+    "media_mime",
+    "media_size"
+  ],
+  "friend_requests": [
+    "from_user_id",
+    "to_user_id",
+    "created_at"
+  ],
+  "friendships": [
+    "user_a",
+    "user_b",
+    "created_at"
+  ],
+  "sessions": [
+    "token_hash",
+    "user_id",
+    "created_at",
+    "expires_at"
+  ],
+  "users": [
+    "id",
+    "username",
+    "username_key",
+    "display_name",
+    "password_salt",
+    "password_hash",
+    "email",
+    "avatar",
+    "created_at",
+    "language",
+    "last_seen_at",
+    "_kodumi_email_unique"
+  ],
+  "storage_buckets": [
+    "id",
+    "name",
+    "owner",
+    "created_at",
+    "updated_at",
+    "public",
+    "avif_autodetection",
+    "file_size_limit",
+    "allowed_mime_types",
+    "owner_id",
+    "type",
+    "versioning_status",
+    "lifecycle_configuration",
+    "lifecycle_configuration_generation"
+  ],
+  "storage_objects": [
+    "id",
+    "bucket_id",
+    "name",
+    "owner",
+    "created_at",
+    "updated_at",
+    "last_accessed_at",
+    "metadata",
+    "version",
+    "owner_id",
+    "user_metadata",
+    "archived_at",
+    "is_delete_marker",
+    "is_versioned"
+  ],
+  "kodumi_media_objects": [
+    "bucket",
+    "object_path",
+    "mime",
+    "content"
+  ]
+}

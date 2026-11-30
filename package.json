@@ -1,0 +1,11 @@
+{
+  "name": "kodumi-backend-deploy",
+  "private": true,
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "start": "npm --prefix backend start",
+    "verify:mysql": "npm --prefix backend run verify:mysql"
+  }
+}
